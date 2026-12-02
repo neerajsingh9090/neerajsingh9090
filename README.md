@@ -65,10 +65,10 @@
   <a href="https://www.linkedin.com/in/neerajsingh001" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40" alt="LinkedIn" />
   </a>&nbsp;&nbsp;
-  <a href="https://www.instagram.com/Lneeraj_ranaL" target="_blank">
+  <a href="https://www.instagram.com/rana_.exe" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="40" height="40" alt="Instagram" />
   </a>&nbsp;&nbsp;
-  <a href="https://wa.me/919999999999/" target="_blank">
+  <a href="https://wa.me/918814813056/" target="_blank">
     <img src="https://github.com/amantiwari8861/C_Batch_11_to_12/raw/master/whatsapp.png" width="40" height="40" alt="WhatsApp" />
   </a>&nbsp;&nbsp;
   <a href="mailto:neerajgill9009@gmail.com">
